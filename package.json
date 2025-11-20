@@ -1,0 +1,17 @@
+{
+  "name": "@appneural/cli-cloud",
+  "version": "0.0.1",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "peerDependencies": {
+    "@appneural/cli-core": "*",
+    "@appneural/cli-shared": "*"
+  },
+  "dependencies": {
+    "execa": "^9.6.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json"
+  }
+}
